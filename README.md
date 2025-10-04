@@ -1,2 +1,9 @@
-# Tan-t-m-
-Merhaba ben Golden Games!
+# Merhaba! Ben GoldenGames!
+
+🤠Genellikle oyun geliştirip araştırmalar yapıyorum! 
+Ayrıca bunları sizlere sunuyorum🤠
+
+
+
+
+
